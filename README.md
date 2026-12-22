@@ -4,6 +4,10 @@
 
 FLoKla ranks candidate lysines by their predicted likelihood of lactylation (Kla). It uses a fixed 41-residue window for classification while allowing the protein language model to draw on sequence context beyond that window.
 
+[![Human and cross-species dataset splits and the two branches of FLoKla feeding a two-layer BiGRU](figures/Figure1_bidir.png)](figures/Figure1_bidir.png)
+
+**Figure 1. Dataset construction and FLoKla architecture.** (A) Human proteins are split by homology group. Non-human proteins are reserved for zero-shot evaluation. (B) FLoKla combines local biochemical features with ProtT5 representations and uses a two-layer BiGRU to predict lactylation at the central lysine.
+
 ## How FLoKla works
 
 1. A frozen ProtT5 encoder produces residue-level representations from extended protein sequences. Overlapping segments are averaged at shared residues.
