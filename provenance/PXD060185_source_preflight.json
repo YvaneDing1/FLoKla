@@ -1,0 +1,19 @@
+{
+  "draft_sha256": "f3e1ed5b32c2b0c902e4a0b478a36a0b2a1141d0390e2be381a79d3d14791767",
+  "counts": {
+    "positive": 275,
+    "proteins": 212,
+    "candidate_negative_pool": 10299
+  },
+  "sampling": {
+    "seed": 20261127,
+    "method": "PCG64 uniform candidate negatives without replacement"
+  },
+  "files": {
+    "experiments\\External_Human_and_CrossSpecies_Audit\\PXD060185_source\\MOESM17.xlsx": "a883f929c3d391744247e0202c1b69c0f8598cf2d8a1a3cc9420285bed72fb79",
+    "experiments\\External_Human_and_CrossSpecies_Audit\\PXD060185_source\\query.fasta": "643a1625e62639b932f779eb6ace4b4f71089c333739b4a5f229268cf7b01414",
+    "experiments\\External_Human_and_CrossSpecies_Audit\\PXD060185_source\\blast.tsv": "13b78fbee041c6f4ddf3667ed7ca459c95ad4c75f018872281442a9b4d369703",
+    "experiments\\External_Human_and_CrossSpecies_Audit\\PXD060185_source\\screened_exact_candidates.csv": "a5b5da7e04bfa472545044b77732ab156af659d4e80a3c0d5674acd01ebdbfa4",
+    "experiments\\External_Human_and_CrossSpecies_Audit\\PXD060185_source\\site_membership.csv": "3819b0f8e654ec6fa121124e1803a6c48193bb3eef01ebe8ac500eefad472d59"
+  }
+}

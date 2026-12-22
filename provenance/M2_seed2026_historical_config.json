@@ -1,0 +1,84 @@
+{
+  "model": "M2",
+  "seed": 2026,
+  "historical_config": {
+    "models": [
+      "C2_BiLSTM"
+    ],
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "batch_size": 32,
+    "max_epochs": 40,
+    "patience": 10,
+    "min_delta": 0.0001,
+    "optimizer": "AdamW",
+    "downstream_lr": 0.0002,
+    "C1_block_lr": 1e-05,
+    "weight_decay": 0.01,
+    "EMA": 0.995,
+    "warmup": 5,
+    "min_lr": 1e-06,
+    "gradient_clipping": null,
+    "augmentation": "disabled",
+    "precision": "train FP16 AMP/GradScaler; val FP32; TF32 true",
+    "selection": "highest validation AUC; exact tie higher AP; exact both earlier",
+    "early_stopping": "AUC anchor improvement > 0.0001 resets patience",
+    "threshold": 0.5,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20261110,
+    "test_access": false,
+    "model": "M2_EqualProjection",
+    "historical_baseline": "C2_BiLSTM",
+    "head_dropout": 0.2,
+    "comparison": "same hidden256/output512, fewer GRU parameters; not parameter-matched",
+    "gru_hidden": 256,
+    "gru_layers": 2,
+    "gru_dropout": 0.0,
+    "seed": 2026,
+    "code_fingerprint": "232ced794c7c61a1e6e659acd2619421e04520ad3efb1d9313d6f8c678f7133f",
+    "fusion_type": "equal_projection"
+  },
+  "fixed_training_manifest": "<local>/fixed_training_manifest.csv",
+  "balanced_validation_manifest": "<local>/balanced_validation_manifest.csv",
+  "selection": {
+    "metric": "Balanced Validation ROC-AUC",
+    "rounding": false,
+    "tie": "earliest epoch",
+    "AP_ranking": false
+  },
+  "threshold": 0.5,
+  "output_directory": "<local>/seed2026",
+  "training_authorized": false,
+  "save_every_epoch": [
+    "raw_weights",
+    "EMA_if_used",
+    "optimizer",
+    "scheduler",
+    "GradScaler_if_used",
+    "Python_NumPy_torch_CPU_CUDA_RNG",
+    "DataLoader_sampler_RNG",
+    "callback_state",
+    "Validation_site_predictions",
+    "metrics",
+    "source_hashes"
+  ],
+  "requires_manual_stage_approval": false,
+  "early_stopping": {
+    "monitor": "balanced_val_auc",
+    "mode": "max",
+    "patience": 10,
+    "min_delta": 0.0,
+    "warmup": 0
+  },
+  "status": "BLOCKED_BACKEND_AND_GPU_PREFLIGHT",
+  "scheduler_monitor": null,
+  "max_epochs": 40,
+  "asset_hashes": {
+    "<local>/fixed_training_manifest.csv": "96888e21e518f84f0494c40d77b8af18258edfdb21535d55d33fa266d0a93438",
+    "<local>/balanced_validation_manifest.csv": "de29b7689e367a8660b3cf40092a605f5658c236e3164413dffc50bb749d52ac"
+  },
+  "protocol_approval_required": true
+}
